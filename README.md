@@ -286,6 +286,10 @@ For that to work, `llama.env` sets:
   diverges partway through the cached one (e.g. same system prompt, new
   trailing turn), instead of discarding the whole slot.
 - `LLAMA_CACHE_RAM` — RAM (MB) reserved for prompt-cache storage.
+- `LLAMA_NO_CACHE_IDLE_SLOTS` — `true` keeps idle slots' prompts in their
+  slots. By default every new task moves them to `LLAMA_CACHE_RAM` and clears
+  the slots, so a busy agent can push out a rarely used one's prompt.
+  `LLAMA_CTX_SIZE` must then hold the prompts of all agents together.
 - `LLAMA_SLOT_SAVE_PATH` — enables `/slots` save/restore/erase so a slot's
   cache can survive a server restart. Empty = disabled.
 
