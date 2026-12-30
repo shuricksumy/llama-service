@@ -53,6 +53,7 @@ ARG_SPEC = [
     ("value", "LLAMA_CHAT_TEMPLATE_KWARGS", "--chat-template-kwargs"),
     ("value", "LLAMA_CACHE_REUSE", "--cache-reuse"),
     ("value", "LLAMA_CACHE_RAM", "--cache-ram"),
+    ("bool", "LLAMA_NO_CACHE_IDLE_SLOTS", "--no-cache-idle-slots"),
     ("bool", "LLAMA_CACHE_PROMPT", "--cache-prompt"),
     ("value", "LLAMA_SLOT_SAVE_PATH", "--slot-save-path"),
     # ("value", "LLAMA_DEFRAG_THOLD", "--defrag-thold") was here -- removed:
